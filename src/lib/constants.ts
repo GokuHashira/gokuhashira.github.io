@@ -626,6 +626,13 @@ export const CERTIFICATIONS = [
 
 export const PROJECTS_LIST = [
   {
+    title: 'How Small Can a Language Model Be and Still Do Math?',
+    description: 'Six language models trained from scratch, from 1M to 1.3B parameters, for math and logic. About 50M parameters was the smallest size that solved two- and three-step word problems with 90% accuracy.',
+    link: 'https://github.com/GokuHashira/gpsaggese.github.io',
+    alttext: 'Small Language Models for Math and Logic',
+    image: `${import.meta.env.BASE_URL}SLM.jpeg`,
+  },
+  {
     title: 'knots',
     description: 'An "Angie\'s List for AI tools" that matches small and rural businesses to vetted AI tools, with trust reports and free setup help. Runner-Up at the UMD AI for Small Business Hack-a-thon.',
     link: 'https://lnkd.in/p/dCjTZdtq',

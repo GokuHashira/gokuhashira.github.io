@@ -19,3 +19,8 @@ pnpm-debug.log*
 
 # macOS-specific files
 .DS_Store
+
+# blog (work in progress, not published yet)
+public/blog/
+src/pages/blog/
+src/layouts/BlogPostLayout.astro
