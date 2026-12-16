@@ -635,7 +635,7 @@ export const PROJECTS_LIST = [
   {
     title: 'How Small Can a Language Model Be and Still Do Math?',
     description: 'Six language models trained from scratch, from 1M to 1.3B parameters, for math and logic. About 50M parameters was the smallest size that solved two- and three-step word problems with 90% accuracy.',
-    link: 'https://github.com/GokuHashira/gpsaggese.github.io',
+    link: 'https://github.com/GokuHashira/gpsaggese.github.io/tree/master/class_project/msml610/Fall2026/projects/UmdTask778_MSML610_Fall2026_Create_a_Small_Language_Model_for_Logic',
     alttext: 'Small Language Models for Math and Logic',
     image: `${import.meta.env.BASE_URL}SLM.jpeg`,
   },
