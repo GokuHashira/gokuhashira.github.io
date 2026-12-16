@@ -627,7 +627,7 @@ export const CERTIFICATIONS = [
 export const PROJECTS_LIST = [
   {
     title: 'Scalable Agent Memory',
-    description: 'A benchmark for long-term memory in AI agents. On LoCoMo, plain dense retrieval matched every LLM-maintained memory we tested (Mem0, A-Mem, Zep and others) at zero writer cost, and spending the LLM at query time helped more than spending it on every stored turn.',
+    description: 'A study of whether AI agent memories that call an LLM on every stored turn (Mem0, A-Mem, Zep) are worth the cost. None was significantly better than plain dense retrieval on LoCoMo, which spends no LLM tokens on storage, and using the LLM when a question arrives helped more. An update took about 17 ms whether the memory held 10K or 1M notes.',
     link: 'https://github.com/GokuHashira/scalable-agent-memory',
     alttext: 'Scalable Agent Memory',
     image: `${import.meta.env.BASE_URL}ScalableAgent.jpeg`,
