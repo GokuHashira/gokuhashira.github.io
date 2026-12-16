@@ -626,11 +626,25 @@ export const CERTIFICATIONS = [
 
 export const PROJECTS_LIST = [
   {
+    title: 'Scalable Agent Memory',
+    description: 'A benchmark for long-term memory in AI agents. On LoCoMo, plain dense retrieval matched every LLM-maintained memory we tested (Mem0, A-Mem, Zep and others) at zero writer cost, and spending the LLM at query time helped more than spending it on every stored turn.',
+    link: 'https://github.com/GokuHashira/scalable-agent-memory',
+    alttext: 'Scalable Agent Memory',
+    image: `${import.meta.env.BASE_URL}ScalableAgent.jpeg`,
+  },
+  {
     title: 'How Small Can a Language Model Be and Still Do Math?',
     description: 'Six language models trained from scratch, from 1M to 1.3B parameters, for math and logic. About 50M parameters was the smallest size that solved two- and three-step word problems with 90% accuracy.',
     link: 'https://github.com/GokuHashira/gpsaggese.github.io',
     alttext: 'Small Language Models for Math and Logic',
     image: `${import.meta.env.BASE_URL}SLM.jpeg`,
+  },
+  {
+    title: 'Chronos Health',
+    description: 'Finds potential clinical-trial protocol deviations and links each flag to the protocol text and the patient event behind it. On 3,000 synthetic patients it found 422 of 423 planted deviations with precision 1.00.',
+    link: 'https://github.com/nydhy/chronos-health',
+    alttext: 'Chronos Health system architecture',
+    image: `${import.meta.env.BASE_URL}ChronosHealth.png`,
   },
   {
     title: 'knots',
@@ -654,6 +668,13 @@ export const PROJECTS_LIST = [
     image: `${import.meta.env.BASE_URL}Majka.png`,
   },
   {
+    title: 'AIEvaluationTool',
+    description: 'AIEvaluationTool is a comprehensive, end-to-end framework designed to automate the evaluation of Indian Conversational AI systems.',
+    link: 'https://github.com/cerai-iitm/AIEvaluationTool',
+    alttext: 'AIEvaluationTool',
+    image: `${import.meta.env.BASE_URL}Arch.jpg`,
+  },
+  {
     title: 'Song Mood Detection using Spotify Dataset',
     description: 'This project uses audio features to determine the mood of songs.',
     link: 'https://github.com/GokuHashira/SpotifyProject',
@@ -666,13 +687,6 @@ export const PROJECTS_LIST = [
     link: 'https://github.com/GokuHashira/GeminiHack',
     alttext: 'SplitSmart',
     image: `${import.meta.env.BASE_URL}SmartSplit.jpg`,
-  },
-  {
-    title: 'AIEvaluationTool',
-    description: 'AIEvaluationTool is a comprehensive, end-to-end framework designed to automate the evaluation of Indian Conversational AI systems.',
-    link: 'https://github.com/cerai-iitm/AIEvaluationTool',
-    alttext: 'AIEvaluationTool',
-    image: `${import.meta.env.BASE_URL}Arch.jpg`,
   },
   {
     title: 'InstructionLLM-QnA',
